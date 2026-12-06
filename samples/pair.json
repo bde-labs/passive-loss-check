@@ -1,0 +1,3 @@
+{"years": [
+{"year": 2025, "filing_status": "mfs", "mfs_lived_apart_all_year": true, "magi": "60000.00", "ratio_places": 2, "activities": [{"id": "R", "kind": "rental_active", "net_income": "0.00", "net_loss": "40000.00", "prior_unallowed": "0.00"}], "stated": {"lines": {"8": "25000.00", "9": "25000.00"}}}
+]}
