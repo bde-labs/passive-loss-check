@@ -1,0 +1,3 @@
+{"years": [
+{"year": 2025, "filing_status": "single", "magi": "140000.00", "ratio_places": 2, "activities": [{"id": "A", "kind": "rental_active", "net_income": "0.00", "net_loss": "10000.00", "prior_unallowed": "0.00", "disposed": {"entire": true, "fully_taxable": true, "related_party": true}}, {"id": "B", "kind": "other", "net_income": "2000.00", "net_loss": "0.00", "prior_unallowed": "0.00"}], "stated": {"part8": {"A": {"unallowed": "0.00", "allowed": "10000.00"}}}}
+]}

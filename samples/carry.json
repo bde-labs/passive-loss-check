@@ -1,0 +1,4 @@
+{"years": [
+{"year": 2025, "filing_status": "single", "magi": "120000.00", "ratio_places": "exact", "activities": [{"id": "A", "kind": "rental_active", "net_income": "0.00", "net_loss": "12000.00", "prior_unallowed": "0.00"}, {"id": "B", "kind": "other", "net_income": "0.00", "net_loss": "8000.00", "prior_unallowed": "0.00"}, {"id": "C", "kind": "other", "net_income": "2000.00", "net_loss": "0.00", "prior_unallowed": "0.00"}]},
+{"year": 2026, "filing_status": "single", "magi": "120000.00", "ratio_places": "exact", "activities": [{"id": "B", "kind": "other", "net_income": "0.00", "net_loss": "1000.00", "prior_unallowed": "5000.00"}]}
+]}
